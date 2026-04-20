@@ -22,7 +22,7 @@ export default function Projects() {
 
         <div ref={ref} className="grid md:grid-cols-2 gap-6">
           {projects.map((project, i) => {
-            const Icon = icons[i] ?? Terminal;
+            const Icon = icons[i] ?? Bot;
             return (
               <Card
                 key={project.title}
